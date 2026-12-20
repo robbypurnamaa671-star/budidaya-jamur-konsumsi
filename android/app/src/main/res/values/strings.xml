@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Budidaya Jamur Konsumsi</string>
+    <string name="title_activity_main">Budidaya Jamur Konsumsi</string>
+    <string name="package_name">com.budidayajamurkonsumsi.app</string>
+    <string name="custom_url_scheme">com.budidayajamurkonsumsi.app</string>
+</resources>
